@@ -120,6 +120,13 @@ If `data-storage-consent` attribute is absent, we assume the consent mode is `al
 
 If `data-storage-consent` attribute is set to `auto` but we are unable to find the consent through the CMPs known to us, we assume the consent mode is `none`. 
 
+## What happens when a user withdraws consent?
+
+A user can change their choice on the cookie banner at any time. When a user gives more consent, the Triptease script can load more products and use more storage. When a user withdraws consent, it can't undo what has already loaded on the page.
+
+Once a browser has run a script, it can't stop that script without loading the page again. This is true of every script on a website, not just Triptease's.
+
+To apply a withdrawal, set your cookie banner to reload the page when the user changes their consent. Most CMPs offer this as a setting. After the reload, the Triptease script reads the new consent and loads only the products and uses only the storage it allows.
 ## What does each Consent Mode do?
 
 ### None
