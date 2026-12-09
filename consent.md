@@ -81,7 +81,7 @@ Note that the value should not be hardcoded in your HTML (or Tag Manager etc.) b
 </script>
 ```
 
-The attribute can be set or updated. Triptease script will automatically detect a change in the attribute and ensure that the storage mechanisms used and products loaded are as per the updated value. 
+The attribute can be set or updated. Triptease script will automatically detect a change in the attribute and apply the updated value. For what this means when consent is withdrawn, see [What happens when a user withdraws consent?](#what-happens-when-a-user-withdraws-consent). 
 
 This attribute can have any of the following values: `none`, `essential`, `functionality`, `performance`, `marketing`, `all`
 
